@@ -4,8 +4,8 @@
 
 Name: bareos_exporter
 Version: 0.6.0
-Release: 1%{?dist}
-Summary: Prometheus exporter for BareOS data recovery system
+Release: 2%{?dist}
+Summary: Prometheus exporter for Bareos backup metrics
 License: MIT
 URL:     https://github.com/vierbergenlars/bareos_exporter
 
@@ -17,7 +17,7 @@ Source2: %{name}.default
 Requires(pre): shadow-utils
 
 %description
-Prometheus exporter for BareOS data recovery system.
+Prometheus exporter for the Bareos backup system.
 
 %prep
 %setup -q -D -c %{name}-v%{version}-linux-amd64
@@ -54,5 +54,8 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 0.19.1
-- Initial packaging for the 0.19.1 branch
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.6.0-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix changelog version, normalize spec summary and changelog
+* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 0.6.0-1
+- Initial packaging for the 0.6.0 branch
