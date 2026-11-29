@@ -1,7 +1,7 @@
 # -*- mode: conf -*-
 
 [Unit]
-Description=Prometheus exporter for BareOS data recovery system
+Description=Prometheus exporter for Bareos backup metrics
 Documentation=https://github.com/vierbergenlars/bareos_exporter
 After=network.target
 
